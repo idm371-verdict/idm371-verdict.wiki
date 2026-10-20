@@ -1,5 +1,3 @@
-### UX RESEARCH
-
 User Archetypes (#2)-
 https://www.figma.com/board/HyZbzr3hs6U4s8OIDUDUj3/UX-Research-FigJam?node-id=0-1&t=vjriyYmCgwd8d1Kq-1
 
