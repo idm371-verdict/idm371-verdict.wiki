@@ -13,3 +13,5 @@
 [Content Expert Interviews (#9)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=31-2)
 
 [Heuristic Analysis on Competitive Products (#19)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=64-2390)
+
+[User Personas (#25)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=140-131)
