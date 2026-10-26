@@ -1,18 +1,15 @@
-User Archetypes (#2)-
-https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=0-1
+[User Archetypes (#2)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=0-1)
 
-Direct & Indirect Competitors (#4)- https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=3-12
+[Direct & Indirect Competitors (#4)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=3-12)
 
-Competitive Feature Comparison (#5)- https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=9-2
+[Competitive Feature Comparison (#5)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=9-2)
 
-User Survey (#6)- https://docs.google.com/forms/d/1hbTDU0H6A_30iQFC3ldRyikJwAQyddAQwZdDq_suT9k/edit
+[User Survey (#6)](https://docs.google.com/forms/d/1hbTDU0H6A_30iQFC3ldRyikJwAQyddAQwZdDq_suT9k/edit)
 
-Competitive Task Flow Analysis (#7)- https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=46-1352
+[Competitive Task Flow Analysis (#7)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=46-1352)
 
-Academic Research (#8)-
-https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=99-172
+[Academic Research (#8)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=99-172)
 
-Content Expert Interviews (#9)-
-https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=31-2
+[Content Expert Interviews (#9)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=31-2)
 
-Heuristic Analysis on Competitive Products (#19)- https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=64-2390
+[Heuristic Analysis on Competitive Products (#19)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=64-2390)
