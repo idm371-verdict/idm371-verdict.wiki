@@ -6,6 +6,8 @@
 
 [User Survey (#6)](https://docs.google.com/forms/d/1hbTDU0H6A_30iQFC3ldRyikJwAQyddAQwZdDq_suT9k/edit)
 
+[User Survey Results (#6)](https://docs.google.com/forms/d/1hbTDU0H6A_30iQFC3ldRyikJwAQyddAQwZdDq_suT9k/edit?ts=6adf986d#responses)
+
 [Competitive Task Flow Analysis (#7)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=46-1352)
 
 [Academic Research (#8)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=99-172)
