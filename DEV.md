@@ -1,0 +1,3 @@
+[Create Excel Database for Products (#29)](https://drexel0-my.sharepoint.com/:x:/r/personal/mp3763_drexel_edu/_layouts/15/Doc.aspx?sourcedoc=%7B3F10B096-5ED6-43F1-8451-99B5244FCC6C%7D&file=verdict_products_data.xlsx&action=default&mobileredirect=true&wdwpf=c)
+
+[Create List of Tasks/Issues for Dev (#13)](https://drexel0-my.sharepoint.com/:x:/r/personal/igb34_drexel_edu/Documents/Verdict-Dev-Task-List.xlsx?d=w76131a2b43024a4190fdf6211d63024d&csf=1&web=1&e=wCHlS5))
