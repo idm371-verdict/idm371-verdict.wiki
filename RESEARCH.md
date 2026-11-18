@@ -14,8 +14,16 @@
 
 [Content Expert Interviews (#9)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=31-2)
 
+[User Interviews (#17)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=534-765&t=OWzFf4rzGFvYK9xA-4)
+
 [Heuristic Analysis on Competitive Products (#19)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=64-2390)
 
 [User Personas (#25)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=140-131)
 
+[Empathy Map (#26)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=337-572&t=OWzFf4rzGFvYK9xA-4)
+
 [Affinity Map (#27)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=145-131)
+
+[Feature Prioritization (#28)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=294-610&t=OWzFf4rzGFvYK9xA-4)
+
+[Journey Maps (#30)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=259-518)
