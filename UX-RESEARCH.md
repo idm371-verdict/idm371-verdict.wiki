@@ -12,9 +12,9 @@
 
 [Academic Research (#8)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=99-172)
 
-[Content Expert Interviews (#9)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=31-2)
-
 [User Interviews (#17)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=534-765&t=OWzFf4rzGFvYK9xA-4)
+
+[Content Expert Interviews (#18)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=541-527)
 
 [Heuristic Analysis on Competitive Products (#19)](https://www.figma.com/design/TYr256VyIGgJmMy6s2zcv1/UX-Research-Design-File?node-id=64-2390)
 
